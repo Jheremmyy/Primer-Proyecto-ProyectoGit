@@ -2,4 +2,8 @@
 PRIMERA LINEA
 =======
 Segunda linea
+<<<<<<< HEAD
+>>>>>>> RamaDos
+=======
+tercera linea
 >>>>>>> RamaDos
