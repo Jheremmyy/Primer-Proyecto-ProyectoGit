@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 PRIMERA LINEA
+=======
+Segunda linea
+>>>>>>> RamaDos
